@@ -3,8 +3,8 @@
 @section("content")
 <nav aria-label="breadcrumb">
         <ol class="breadcrumb">
-            <li class="breadcrumb-item"><a href="http://sobreruedas.test/admin">Inicio</a></li>
-            <li class="breadcrumb-item"><a href="http://sobreruedas.test/admin/list-permisos">Listar permisos</a></li>
+            <li class="breadcrumb-item"><a href="hhttp://localhost:8000/admin">Inicio</a></li>
+            <li class="breadcrumb-item"><a href="http://localhost:8000/admin/list-permisos">Listar permisos</a></li>
         </ol>
     </nav>
 

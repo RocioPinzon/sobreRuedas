@@ -24,7 +24,9 @@
                     <div class="md:w-1/3 w-full"><img class="rounded-lg shadow-lg antialiased" src="https://picsum.photos/450/450" /></div>
                     <div class="md:w-2/3 w-full px-3 flex flex-row flex-wrap">
                     <div class="w-full text-right text-gray-700 font-semibold relative pt-3 md:pt-0">
-                    <div class="text-sm text-gray-300 hover:text-gray-400 cursor-pointer md:absolute pt-3 md:pt-0 bottom-0 right-0">Last Seen: <strong>2 days ago</strong></div>
+                   
+                    <div class="text-sm text-gray-300 hover:text-gray-400 cursor-pointer md:absolute pt-3 md:pt-0 bottom-0 right-0">Ultima conexión: <strong>{{ Auth::user()->updated_at->isoFormat('dddd H:mm') }}</strong></div>
+                    
                     </div>
                     </div>
                     </div>

@@ -88,4 +88,11 @@ class UserController extends Controller
     {
         //
     }
+
+    public function showProfile($name)
+{
+    $user = User::where('name', $name)->firstOrFail();
+
+    return view('perfil', compact('user'));
+}
 }

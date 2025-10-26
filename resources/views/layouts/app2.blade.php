@@ -22,7 +22,7 @@
         <header class="w-full bg-gray-500">
             <nav class="bg-white border-gray-200 px-2 sm:px-4 py-2.5 rounded dark:bg-gray-800">
                 <div class="container flex flex-wrap justify-between items-center mx-auto">
-                    <a href="http://sobreruedas.test/" class="flex items-center">
+                    <a href="http://localhost:8000/" class="flex items-center">
                         <img src="/images/sobre-ruedas-logo.png" style="width:200px" class="" alt="Sobre Ruedas" />
                     </a>
                     <button data-collapse-toggle="mobile-menu" type="button" class="inline-flex items-center p-2 ml-3 text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600" aria-controls="mobile-menu-2" aria-expanded="false">
@@ -34,14 +34,19 @@
                     
                       
                         <ul class="relative flex-row mt-4 md:flex-row m-0 md:text-sm md:font-medium">    
+                            
                             <div class="py-4">
                                 @auth  
-                                    <a href="http://sobreruedas.test/" class="px-4 no-underline hover:underline text-sm font-normal text-teal-800 uppercase" aria-current="page">Inicio</a>
+                                    <a href="http://localhost:8000" class="px-4 no-underline hover:underline text-sm font-normal text-teal-800 uppercase" aria-current="page">Inicio</a>
 
                                     <a href="{{route('projects.index')}}" class="px-4 no-underline hover:underline text-sm font-normal text-teal-800 uppercase">
                                     {{ __("Mis Videos") }}
                                     </a>
-                                
+                                    
+                                    <a href="{{route('gallery.index')}}" class="px-4 no-underline hover:underline text-sm font-normal text-teal-800 uppercase">
+                                    {{ __("Galería") }}
+                                    </a>
+
                                     <a href="{{route('contacta.index')}}" class="px-4 no-underline hover:underline text-sm font-normal text-teal-800 uppercase">
                                         {{ __("Contacta") }}
                                     </a>

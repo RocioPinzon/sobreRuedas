@@ -76,6 +76,16 @@
                     </div>
                 </form>
 
+                <div class="social-login">
+                    <a href="{{url('auth/google') }}">
+                        <button class="google-btn">
+                            <img src="https://logopng.com.br/logos/google-37.png" alt="Logo Google">
+                            Iniciar con Google
+
+                        </button>
+                    </a>
+                </div>
+
             </section>
         </div>
     </div>

@@ -23,7 +23,7 @@
     <header class="w-full bg-gray-500">
         <nav class="bg-white border-gray-200 px-2 sm:px-4 py-2.5 rounded dark:bg-gray-800">
             <div class="container flex flex-wrap justify-between items-center mx-auto">
-                <a href="http://sobreruedas.test/" class="flex items-center">
+                <a href="http://localhost:8000" class="flex items-center">
                     <img src="/images/sobre-ruedas-logo.png" style="width:200px" class="" alt="Sobre Ruedas" />
                 </a>
                 <button data-collapse-toggle="mobile-menu" type="button" class="inline-flex items-center p-2 ml-3 text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600" aria-controls="mobile-menu-2" aria-expanded="false">
@@ -37,7 +37,7 @@
                     <ul class="relative flex flex-col mt-4 md:flex-row md:space-x-8 md:mt-0 md:text-sm md:font-medium">
                         <div class="top-0 right-0 mt-4 mr-4 space-x-4 sm:mt-6 sm:mr-6 sm:space-x-6">
                             @auth
-                                <a href="{{ url('/perfil') }}" class="no-underline hover:underline text-sm font-normal text-teal-800 uppercase">{{ __('Perfil') }}</a>
+                                <a href="{{ url('/perfil/' . '@' . Auth::user()->name) }}" class="no-underline hover:underline text-sm font-normal text-teal-800 uppercase">{{ __('Perfil') }}</a>
                             @else
                             <a href="{{ route('login') }}" class="no-underline hover:underline text-sm font-normal text-teal-800 uppercase">{{ __('Login') }}</a>
                             @if (Route::has('register'))
@@ -60,7 +60,7 @@
 
     @php( $projects = \App\Models\Project::paginate(6)) 
     
-    <div class="grid justify-center w-2/3 p-4">
+    <div class="grid justify-center w-2/3 p-4 mt-10">
         <video class="aspect-video rounded-xl" playsinline="playsinline" autoplay="autoplay" muted="muted" loop="loop">
             <source src="images/roller-video-inicio.mp4" type="video/mp4">
         </video>
@@ -75,18 +75,18 @@
     </div>
 
 
-    <div class="containerPortada">
+    <div class="grid justify-center w-3/4">
         <div class="py-4 ">
         <h2 class="text-center">Últimos vídeos publicados</h2>
         
         </div> 
     
-        <div class="grid grid-cols-3 p-5 mx-5 justify-items-stretch gap-4">
+        <div class="grid grid-cols-3 mx-5 justify-items-stretch gap-5 my-5">
                 
             @forelse($projects as $project)
-            <div class="bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 ">
+            <div class="bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 my-4">
                 <a href="#">
-                    <iframe class="h-80 rounded-t-lg" width="100%" height="515" src="https://www.youtube.com/embed/{{ $project->description }}" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    <iframe class="h-60 rounded-t-lg" width="100%" src="https://www.youtube.com/embed/{{ $project->description }}" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                 </a>
                 <div class="p-5 grid grid-rows gap-6">
                     
@@ -100,7 +100,7 @@
                         <span class="bg-indigo-100 text-indigo-800 text-xs font-medium me-2 px-2.5 py-0.5 rounded-full dark:bg-gray-700 dark:text-indigo-400 border border-indigo-400 ">Sktepark</span>
                     </div>
                     
-                    <div class="grid grid-cols-2">
+                    <div>
                         <p>Subido por 
                             <span class="italic">
                             
